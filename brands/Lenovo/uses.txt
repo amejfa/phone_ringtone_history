@@ -1,0 +1,27 @@
+2010: Lenovo LePhone series
+2011: A series
+2012: A318T (released in 2013, but the ringtones were used in 2012) & S850
+2013: K series & A399T Plus
+2015: Vibe UI
+2017: ZUI (minus ZUK)
+2018: ZUI's updated ringtone list
+2020: Guitar (ZUI)
+2021: ZUI WAVs from updated K series
+2022: Stereo & StereoLenovo
+2026/Regular: Legion Y70 2026 (also used on Motorola)
+2026/Semi: Legion Y70 2026 ringtones with the Motorola vibrations.
+
+Rebranded Lenovos for the WAVs:
+Moto E7: Lenovo K12
+Moto E7 Plus: Lenovo K12 (China)
+Moto E7i Power: Lenovo K13
+Moto E20: Lenovo K14
+Moto E32: Lenovo K15
+Moto E40: Lenovo K14 Plus
+Moto G9 Play (G9 in India): Lenovo K12 Note
+Moto G10: Lenovo K13 Note (marketed as G20 in some regions)
+Moto G22: Lenovo K15 Plus
+Moto G30: Lenovo K13 Pro
+Moto G31: Lenovo K14 Note
+
+(Some phones that were on Google Play Console but "never released" has actually released, it's just only in obscure markets like China and Russia).

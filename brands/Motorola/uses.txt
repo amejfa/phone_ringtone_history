@@ -1,5 +1,5 @@
-2009/Global: Motorola Cliq (US)/DEXT (Global) (MB200) (no Motorola ringtones there)
-2009/QRTY: QRTY (Korean Droid)
+2009/Global: Moto ringtone as OGG
+2009/Korean: QRTY (Korean Droid)
 DROID/2009: Droid (A855)
 Limited Edition/R2-D2: Droid 2 R2-D2
 DROID/2010: Droid X

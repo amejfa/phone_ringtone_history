@@ -7,7 +7,8 @@ DROID/2010: Droid X
 2010/Pack 2: Milestone 2 (A953)
 2010/Pack 3: Backflip
 DROID/2011: Droid RAZR (XT912)
-2011/Smartphones: Droid RAZR M (later reused on global phones)
+2011/Pack 1: Droid RAZR M (later reused on global phones)
+2011/Pack 2: Atrix 4G
 2012: Photon Q (later reused in the RAZR D1)
 2013: Moto X (1st generation)
 Limited Edition/Ferrari: Moto G Ferrari Edition

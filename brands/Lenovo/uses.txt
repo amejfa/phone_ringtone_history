@@ -9,7 +9,7 @@
 2021: ZUI WAVs from updated K series
 2022: Stereo & StereoLenovo
 2026/Regular: Legion Y70 2026 (also used on Motorola)
-2026/Semi: Legion Y70 2026 ringtones with the Motorola vibrations.
+2026/Semi: ZUI ringtones with the Motorola vibrations.
 
 Rebranded Lenovos for the WAVs:
 Moto E7: Lenovo K12

@@ -6,10 +6,12 @@ DROID/2010: Droid X
 2010/Pack 1: Spice Key (XT316)
 2010/Pack 2: Milestone 2 (A953)
 DROID/2011: Droid RAZR (XT912)
-2011: Droid RAZR M (later reused on global phones)
+2011/Smartphones: Droid RAZR M (later reused on global phones)
 2012: Photon Q (later reused in the RAZR D1)
 2013: Moto X (1st generation)
 Limited Edition/Ferrari: Moto G Ferrari Edition
+DROID/2014: Droid Turbo
+DROID/2015: Droid Turbo 2 & Maxx 2
 2016: Moto Z
 2017/OGG: Global Sound Pack (started with the Moto G5)
 2017/MP3: Moto C (Attentive ringtone only as the rest of the sound sounds are the same as their OGG variants)

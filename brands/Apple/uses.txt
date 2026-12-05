@@ -1,0 +1,8 @@
+iPhone OS 1: Used on the OG iPhone
+iOS 4: Introduced on iOS 4
+iOS 7: Introduced on iOS 7 (e.g. Marimba, which is usually confused for the default ringtone of the OG iPhone)
+iOS 11: Reflection ringtone
+iOS 17: EncoreInfinitum
+iOS 26: EncoreRemix (mostly Reflection variants except for LittleBird)
+
+File formats are in M4R instead of MP3/OGG here.
